@@ -1,0 +1,18 @@
+# IDE
+.idea/
+*.iml
+
+# Local configuration / secrets
+.env
+.env.*
+config.local.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# OS/editor files
+.vscode/
